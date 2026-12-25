@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:42:14Z",
+  "updated_at": "2026-12-25T19:14:11Z",
   "quotes": {
     "AAPL": {
       "price": 345.67,
@@ -362,52 +362,52 @@
       "chg_1d": 0.0084
     },
     "BTC-USD": {
-      "price": 49317.39,
-      "chg_1d": 0.0493
+      "price": 49356.41,
+      "chg_1d": 0.0034
     },
     "ETH-USD": {
-      "price": 1562.48,
-      "chg_1d": 0.0252
+      "price": 1571.92,
+      "chg_1d": 0.0076
     },
     "SOL-USD": {
-      "price": 61.28,
-      "chg_1d": 0.0361
+      "price": 60.84,
+      "chg_1d": -0.0068
     },
     "BNB-USD": {
-      "price": 463.31,
-      "chg_1d": 0.0216
+      "price": 464.65,
+      "chg_1d": 0.0028
     },
     "XRP-USD": {
-      "price": 0.811,
-      "chg_1d": 0.047
+      "price": 0.8137,
+      "chg_1d": 0.0018
     },
     "ADA-USD": {
-      "price": 0.1312,
-      "chg_1d": 0.0304
+      "price": 0.12919,
+      "chg_1d": -0.0151
     },
     "DOGE-USD": {
-      "price": 0.05024,
-      "chg_1d": 0.0101
+      "price": 0.04983,
+      "chg_1d": -0.008
     },
     "AVAX-USD": {
-      "price": 5.99,
-      "chg_1d": 0.025
+      "price": 5.89,
+      "chg_1d": -0.0147
     },
     "LINK-USD": {
-      "price": 7.95,
-      "chg_1d": 0.0318
+      "price": 7.82,
+      "chg_1d": -0.0148
     },
     "DOT-USD": {
-      "price": 0.5579,
-      "chg_1d": -0.002
+      "price": 0.5558,
+      "chg_1d": -0.0065
     },
     "LTC-USD": {
-      "price": 42.38,
-      "chg_1d": 0.0027
+      "price": 41.92,
+      "chg_1d": -0.0158
     },
     "ATOM-USD": {
-      "price": 0.9562,
-      "chg_1d": 0.0038
+      "price": 0.9555,
+      "chg_1d": 0.0003
     },
     "SPY": {
       "price": 740.23,
